@@ -1,0 +1,11 @@
+elevenlabs
+pyaudio
+openai
+python-dotenv
+pillow
+langchain-community
+
+
+u can download all of this library with use 
+
+pip install [name library]
